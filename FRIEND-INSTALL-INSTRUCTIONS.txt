@@ -1,0 +1,35 @@
+Vyrnax Remade v2.0 - Clean One-Click Install
+
+IMPORTANT:
+1. Right-click the zip and choose Extract All first.
+2. Open the extracted folder.
+3. Double-click Install-Vyrnax-Remade.cmd.
+
+Do not run the installer directly from WinRAR, 7-Zip, or Windows zip preview.
+
+Before installing:
+- Close SPT.Server.
+- Close EscapeFromTarkov.
+- Close the SPT Launcher.
+
+What this v2 installer does:
+- Installs only the server-side Vyrnax Remade trader mod.
+- Installs the mod to user\mods\VyrnaxRemade.
+- Backs up/removes old user\mods\VyrnaxTrader.
+- Backs up/removes old BepInEx\plugins\VyrnaxSecondChance.
+- Disables the old Second Chance config file if present.
+- Cleans obsolete Vyrnax profile items, while keeping Hoard Tokens.
+
+V2 does NOT include:
+- Second Chance Beacon
+- Revival insurance
+- Respawn/teleport rescue
+- Yellow flare rescue
+- Client-side health scanner
+- VyrnaxSecondChance.dll
+
+V2 includes:
+- Vyrnax Hoardkeeper and Vyrnax's Vault as separate in-game traders.
+- 5-minute trader refresh.
+- 150,000 Hoard Token buy stock/limit.
+- Better Vault ammo, guns, level-6 armor, loadouts, and random raid/airdrop cases.
